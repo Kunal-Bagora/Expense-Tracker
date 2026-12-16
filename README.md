@@ -16,10 +16,10 @@ A simple expense management project with two versions:
 - JSON data import & export
 
 ### 🛠️ Built With
-Python • OOP • JSON • HTML • CSS • JavaScript • Tailwind CSS • Chart.js
+Python • OOP • JSON • HTML • CSS • JavaScript • Tailwind CSS • Chart.js • Streamlit
 
 ### 🚀 Live Demo
-[Open Expense Tracker](YOUR_LIVE_LINK_HERE)
+[[Open Expense Tracker](YOUR_LIVE_LINK_HERE)](https://expense-tracker-5jg9gk66ncmjapohvw8peq.streamlit.app/)
 
 ### 💻 Run Python Version
 ```bash
