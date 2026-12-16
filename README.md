@@ -19,7 +19,7 @@ A simple expense management project with two versions:
 Python • OOP • JSON • HTML • CSS • JavaScript • Tailwind CSS • Chart.js • Streamlit
 
 ### 🚀 Live Demo
-[[Open Expense Tracker](YOUR_LIVE_LINK_HERE)](https://expense-tracker-5jg9gk66ncmjapohvw8peq.streamlit.app/)
+(YOUR_LIVE_LINK_HERE)](https://expense-tracker-5jg9gk66ncmjapohvw8peq.streamlit.app/)
 
 ### 💻 Run Python Version
 ```bash
